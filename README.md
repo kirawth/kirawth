@@ -2,178 +2,70 @@
 
 Full-Stack Developer · Software Engineer · Open-Source Developer
 
+Based in Dubai, UAE 🇦🇪 | 6+ years of experience
+
 ```javascript
 const Kira = {
     pronouns: ["He", "Him"],
-    location: "Dubai, United Arab Emirates",
+    location: "Dubai, UAE",
 
-    about: {
-        role: "Full-Stack Developer",
-        experience: "6+ Years",
-        focus: [
-            "Software Engineering",
-            "Backend Architecture",
-            "Web & Mobile Development",
-            "Distributed Systems",
-            "Developer Tooling"
-        ],
-        currentFocus: [
-            "High-Performance Systems",
-            "Scalable Infrastructure",
-            "Performance Optimization"
-        ],
-        funFact: "I love cars."
-    },
+    languages: ["TypeScript", "JavaScript", "Rust", "Go", "Python", "Java", "SQL"],
 
     stack: {
-        languages: [
-            "TypeScript", "JavaScript", "Rust",
-            "Go", "Python", "Java", "SQL"
-        ],
-
-        frontend: [
-            "React", "Next.js", "Tailwind CSS",
-            "Framer Motion", "GSAP", "Three.js",
-            "HTML5", "CSS3"
-        ],
-
-        mobile: [
-            "React Native", "Expo"
-        ],
-
-        backend: [
-            "Node.js", "Express.js", "NestJS", "Hono"
-        ],
-
-        databases: [
-            "PostgreSQL", "MongoDB", "Redis", "SQLite"
-        ],
-
-        orm: [
-            "Drizzle", "Prisma"
-        ],
-
-        realtime: [
-            "WebSockets", "Socket.IO", "REST APIs"
-        ],
-
-        discord: [
-            "Seyfert", "Yuna", "Discord.js",
-            "Lavalink", "Discord API"
-        ],
-
-        infrastructure: [
-            "Docker", "Docker Compose", "Linux",
-            "Ubuntu", "Debian", "Cloudflare",
-            "Google Cloud", "Vercel"
-        ],
-
-        testing: [
-            "Vitest", "Playwright"
-        ],
-
-        tools: [
-            "Git", "GitHub", "GitHub Actions",
-            "ESLint", "Prettier", "Zod", "npm", "pnpm"
-        ]
+        frontend: ["React", "Next.js", "Tailwind CSS", "GSAP", "Three.js"],
+        mobile: ["React Native", "Expo"],
+        backend: ["Node.js", "Hono", "NestJS", "Express.js"],
+        database: ["PostgreSQL", "Redis", "MongoDB", "SQLite"],
+        orm: ["Drizzle", "Prisma"],
+        discord: ["Seyfert", "Yuna", "Discord.js", "Lavalink"],
+        infrastructure: ["Docker", "Linux", "Cloudflare", "GCP", "Vercel"],
+        tools: ["Git", "GitHub Actions", "Vitest", "Playwright", "Zod"]
     },
 
-    engineering: {
-        architecture: [
-            "Modular Architecture",
-            "Event-Driven Architecture",
-            "Distributed Systems",
-            "Monorepos"
-        ],
+    interests: [
+        "Distributed Systems",
+        "Backend Architecture",
+        "High-Performance Systems",
+        "Scalable Infrastructure",
+        "Open-Source Development"
+    ],
 
-        performance: [
-            "Caching Strategies",
-            "Database Optimization",
-            "Concurrency",
-            "Memory Optimization",
-            "Horizontal Scaling"
-        ],
-
-        security: [
-            "Authentication & Authorization",
-            "Data Encryption",
-            "Rate Limiting",
-            "API Security",
-            "Access Control"
-        ],
-
-        principles: [
-            "Simplicity over complexity",
-            "Performance without compromise",
-            "Security by design",
-            "Maintainability over unnecessary abstraction",
-            "Write less, accomplish more"
-        ]
-    },
-
-    askMeAbout: [
-        "Full-Stack Development",
-        "Backend Engineering",
-        "Rust & Go",
-        "System Design",
-        "Discord Applications",
-        "API Development",
-        "Database Architecture",
-        "Infrastructure & Deployment",
-        "Performance Optimization"
-    ]
+    funFact: "I love cars."
 };
 ```
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a full-stack developer based in Dubai, UAE, with over
-6 years of experience building scalable, reliable, and
-performance-oriented software.
+I'm a software developer passionate about building fast, reliable,
+secure, and scalable applications. I value clean architecture,
+minimal dependencies, and practical engineering over unnecessary complexity.
 
-My work spans web applications, mobile applications,
-backend systems, Discord applications, developer tooling,
-and cloud infrastructure.
-
-I enjoy solving complex engineering problems with simple,
-maintainable solutions. My approach to software development
-prioritizes performance, reliability, security, and clean
-architecture without unnecessary boilerplate or abstraction.
-
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description |
 | --- | --- |
-| [Miwi](https://miwibot.pro) | A scalable, all-in-one Discord application featuring moderation, music, automation, and server management. |
-| [Byaku](https://github.com/kirawth/byaku) | An open-source developer console for Seyfert, featuring runtime debugging, object inspection, and interactive developer tools. |
-| [Death Note](https://github.com/KortzLab/DeathNote) | An immersive web experience featuring WebGL, interactive 3D animations, and cinematic visual effects. |
-| [Strevy](https://strevy.app) | A mobile application for couples, featuring real-time communication, shared memories, and interactive experiences. |
-| [KortzLab](https://kortzlab.pro) | A software development agency focused on modern digital products and custom software solutions. |
+| [Miwi](https://miwibot.pro) | Scalable, all-in-one Discord application. |
+| [KageOS](https://github.com/KortzLab/kageos) | Open-source, self-hosted web OS for Linux server management. |
+| [Byaku](https://github.com/kirawth/byaku) | Open-source developer console for Seyfert. |
+| [Strevy](https://strevy.app) | Real-time mobile application for couples. |
+| [KortzLab](https://kortzlab.pro) | Software development agency. |
 
-## 🧠 Engineering Philosophy
+## Engineering Philosophy
 
-- Write code that is easy to understand and maintain.
-- Avoid unnecessary abstractions and boilerplate.
-- Optimize based on measurements, not assumptions.
-- Design systems for reliability, security, and scalability.
-- Keep dependencies minimal and intentional.
-- Prefer simple solutions over overengineered architectures.
-- Treat production reliability as a feature.
-- Build software that solves real problems.
+- Simplicity over complexity.
+- Performance backed by measurements.
+- Security and reliability by design.
+- Minimal dependencies and meaningful abstractions.
+- Write less, accomplish more.
 
-## 🔗 Connect
+## Connect
 
-- 🌐 [Website](https://thekira.pro)
-- 💻 [Portfolio](https://h4sib.pro)
-- 🏢 [KortzLab](https://kortzlab.pro)
-- 🤖 [Miwi](https://miwibot.pro)
-- 📧 [Personal Email](mailto:contact@thekira.pro)
-- 📧 [Miwi Email](mailto:hasib@miwibot.pro)
-- 🐙 [GitHub](https://github.com/kirawth)
-- 💬 Discord: `kirawth`
+- Website: [thekira.pro](https://thekira.pro)
+- Portfolio: [h4sib.pro](https://h4sib.pro)
+- Email: [contact@thekira.pro](mailto:contact@thekira.pro)
+- Discord: `kirawth`
+- Community: [Kira's Hideout](https://discord.gg/hpA65wKuuF)
 
 ---
 
-> Good engineering isn't about writing more code.
-> It's about solving complex problems with the least
-> unnecessary complexity.
+> Good engineering is solving complex problems without introducing unnecessary complexity.
